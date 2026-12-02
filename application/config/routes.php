@@ -87,5 +87,17 @@ $route['logout'] = 'Pelanggan_controller/logout';
 $route['profil'] = 'Pelanggan_controller/profil';
 
 #ecom
-$route['produk'] = 'produk_controller/detail';
-$route['produk/(:num)'] = 'produk_controller/detail/$1';
+$route['produk'] = 'Produk_controller/detail';
+$route['produk/(:num)'] = 'Produk_controller/detail/$1';
+
+#Keranjang
+$route['keranjang'] = 'Keranjang_controller/index';
+$route['keranjang/tambah'] = 'Keranjang_controller/tambah';
+$route['keranjang/ubah'] = 'Keranjang_controller/ubah_keranjang';
+$route['keranjang/hapus'] = 'Keranjang_controller/hapus_produk_keranjang';
+
+#Pesanan
+$route['pesanan'] = 'pesanan_controller/index';
+$route['pesanan/tambah'] = 'pesanan_controller/tambah_pesanan';
+
+

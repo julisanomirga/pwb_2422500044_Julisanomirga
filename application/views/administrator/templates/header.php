@@ -5,59 +5,36 @@
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <title>Dashboard - Title</title>
-    <!-- <link href="https://cdn.jsdelivr.net/npm/simple-datatables@latest/dist/style.css" rel="stylesheet" /> -->
-    <link href="<?= base_url() ?>assets/css/styles.css" rel="stylesheet" />
-    <script src="<?= base_url() ?>assets/plugins/fontawesome/js/all.js" crossorigin="anonymous"></script>
-    <script src="<?= base_url() ?>assets/plugins/jquery/jquery-1.11.0.min.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" type="text/css" href="<?= base_url() ?>assets/plugins/slick/slick.css" />
-    <link rel="stylesheet" type="text/css" href="<?= base_url() ?>assets/plugins/slick/slick-theme.css" />
+    <title>Admin PetShop - Dashboard</title>
 
+    <!-- Google Font: Source Sans Pro -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+    <!-- Font Awesome (Menggunakan CDN agar pasti terbaca) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!-- CSS Utama AdminLTE 3 (Menggunakan CDN agar layout langsung rapi) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/css/adminlte.min.css">
 </head>
 
-<body class="sb-nav-fixed">
+<body class="hold-transition sidebar-mini">
+<div class="wrapper">
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-2" aria-label="Eighth navbar example">
-        <div class="container">
-            <a class="navbar-brand" href="#">PetShop</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample07" aria-controls="navbarsExample07" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+    <!-- Navbar Atas Bawaan AdminLTE 3 -->
+    <nav class="main-header navbar navbar-expand navbar-white navbar-light">
+        <!-- Tombol garis tiga untuk buka/tutup sidebar -->
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars"></i></a>
+            </li>
+            <li class="nav-item d-none d-sm-inline-block">
+                <a href="<?= base_url('admin') ?>" class="nav-link">Home</a>
+            </li>
+        </ul>
 
-            <div class="collapse navbar-collapse" id="navbarsExample07">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="<?= base_url() ?>">Home</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">Kategori</a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Action</a></li>
-                            <li><a class="dropdown-item" href="#">Another action</a></li>
-                            <li><a class="dropdown-item" href="#">Something else here</a></li>
-                        </ul>
-                    </li>
-                </ul>
-                <form role="search" class="me-3">
-                    <input class="form-control" type="search" placeholder="Search" aria-label="Search">
-                </form>
-
-                    <?php if ($this->session->has_userdata('pelanggan_login')) : ?>
-                    <div class="text-end">
-                        <a href="<?= base_url('profil') ?>" class="btn btn-outline-light me-2 ">Profil</a>
-                        <a href="<?= base_url('pesanan') ?>" class="btn btn-outline-light me-2 ">Pesanan</a>
-                        <a href="<?= base_url('keranjang') ?>" class="btn btn-outline-light me-2 ">Kerajang</a>
-                        <a href="<?= base_url('logout') ?>" class="btn btn-danger">Logout</a>
-                    </div>
-                    <?php else : ?>
-                    <div class="text-end">
-                        <a href="<?= base_url('login') ?>" class="btn btn-outline-light me-2 ">Login</a>
-                        <a href="<?= base_url('register') ?>" class="btn btn-warning">Register</a>
-                    </div>
-                    <?php endif ?>
-                
-            </div>
-        </div>
+        <!-- Menu Kanan Atas -->
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+                <a href="<?= base_url('logout') ?>" class="btn btn-danger btn-sm">Logout</a>
+            </li>
+        </ul>
     </nav>
+    <!-- /.navbar -->
